@@ -1,0 +1,3 @@
+Model,Best CV ROC-AUC,CV ROC-AUC std,Best Parameters
+XGBoost,0.9456820817020282,0.003126249407778413,"{'model__colsample_bytree': np.float64(0.9627313766183017), 'model__gamma': np.float64(1.3606612469231765), 'model__learning_rate': np.float64(0.09051422630641873), 'model__max_depth': 3, 'model__min_child_weight': np.float64(14.240458850500502), 'model__n_estimators': 332, 'model__reg_alpha': np.float64(5.5339002094597965e-06), 'model__reg_lambda': np.float64(0.311865662055198), 'model__scale_pos_weight': np.float64(44.16145521430405), 'model__subsample': np.float64(0.7669644012595116)}"
+Logistic Regression,0.9419509528678682,0.003399315891079062,"{'model__C': np.float64(0.0323042825224096), 'model__class_weight': None, 'model__l1_ratio': 1.0}"
